@@ -47,61 +47,29 @@ I enjoy taking ideas from concept to implementation — combining data, software
 
 <div align="center">
 
-### Programming
-
-<a href="https://www.python.org/">
+### Programming & Data
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55" height="55" alt="Python">
-</a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://en.cppreference.com/w/c">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="55" height="55" alt="C">
-</a>
-
-<br><br>
-
-### Data Science & AI
-
-<a href="https://pandas.pydata.org/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="55" height="55" alt="Pandas">
-</a>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL / SQL">
 &nbsp;&nbsp;&nbsp;
-<a href="https://numpy.org/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="55" height="55" alt="NumPy">
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://pytorch.org/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="55" height="55" alt="PyTorch">
-</a>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" width="55" height="55" alt="Jupyter Notebook">
 
 <br><br>
 
 ### Development & Tools
-
-<a href="https://git-scm.com/">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50" height="50" alt="Git">
-</a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.gnu.org/software/bash/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="50" height="50" alt="Bash">
-</a>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="50" height="50" alt="GitHub">
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.mysql.com/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="50" height="50" alt="MySQL">
-</a>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="50" height="50" alt="VS Code">
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.figma.com/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="50" height="50" alt="Figma">
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.blender.org/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="50" height="50" alt="Blender">
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.adobe.com/products/photoshop.html">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" width="50" height="50" alt="Photoshop">
-</a>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg" width="50" height="50" alt="Socket.IO">
 
 </div>
+
+**Currently learning:** Machine Learning, Deep Learning, Generative AI
+
+**Seeking:** Paid Python / AI-ML internship for June–August 2027 (Indore or remote)
 
 ---
 
